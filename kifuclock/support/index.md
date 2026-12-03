@@ -4,33 +4,6 @@ title: KifuClock サポート / Support
 lang: ja
 ---
 
-<style>
-.kifuclock-support-comparison {
-  width: 100%;
-  border-collapse: collapse;
-  table-layout: fixed;
-  margin: 20px 0;
-}
-.kifuclock-support-comparison th,
-.kifuclock-support-comparison td {
-  border: 1px solid #a8b5ad;
-  padding: 10px 12px;
-  text-align: left;
-  vertical-align: top;
-  overflow-wrap: anywhere;
-}
-.kifuclock-support-comparison thead th {
-  background: #e5f3eb;
-}
-.kifuclock-support-comparison th:first-child { width: 50%; }
-.kifuclock-support-comparison th:nth-child(2) { width: 15%; }
-.kifuclock-support-comparison th:nth-child(3) { width: 35%; }
-@media (max-width: 560px) {
-  .kifuclock-support-comparison th,
-  .kifuclock-support-comparison td { padding: 8px 6px; }
-}
-</style>
-
 [English support](#english-support)
 
 # KifuClock サポート
@@ -51,56 +24,42 @@ KifuClockの使い方や購入についてお困りの場合は、以下をご�
 
 パスワードやカード番号は送らないでください。画像に関係のない個人情報が写っている場合は隠してください。購入に関する確認で追加情報が必要な場合は、こちらからご案内します。
 
-## 無料で使える範囲とProの違い
+## 60日間の無料試用
 
-対局時計の基本機能は無料です。
+ホームの「60日間の無料試用を確認・開始」から試用を始められます。開始から60日間は、対局時計の全機能を使えます。お気に入りの時間設定と対局履歴・消費時間グラフの閲覧には件数制限がなく、囲碁棋譜は3局まで保存できます。試用開始にはインターネット接続が必要です。試用終了時の自動課金はありません。
 
-<table class="kifuclock-support-comparison">
-  <thead>
-    <tr>
-      <th scope="col">機能</th>
-      <th scope="col">無料</th>
-      <th scope="col">上限を解除する商品</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>お気に入りの時間設定</td><td>2件</td><td>対局時計Pro</td></tr>
-    <tr><td>対局履歴・消費時間グラフの閲覧</td><td>直近5局</td><td>対局時計Pro</td></tr>
-    <tr><td>囲碁棋譜の保存</td><td>3局</td><td>囲碁棋譜Pro</td></tr>
-  </tbody>
-</table>
+試用終了後も、保存済みの対局履歴・消費時間グラフ・囲碁棋譜を閲覧でき、棋譜をSGFで書き出せます。新しい対局を始める場合や、棋譜を作成・編集・取り込みする場合は購入が必要です。
 
-2つのProはそれぞれ別の買い切り商品です。サブスクリプションではありません。価格はアプリの「Pro機能」画面でご確認ください。
+## 買い切りの購入プラン
 
-保存済みの囲碁棋譜は、無料でも閲覧・編集・SGF出力ができます。直近5局より古い対局履歴は件数制限によって削除されませんが、閲覧には対局時計Proが必要です。囲碁棋譜Proだけでは、古い対局履歴のグラフや、それに連携した棋譜上の時間表示は解除されません。
+ホームの歯車から「詳細設定」を開き、「購入プラン」で価格を確認できます。試用中も購入できます。
 
-## 購入したProが使えない場合
+- **基本版** — 対局時計の全機能を使い続けられます。囲碁棋譜は3局まで作成・編集・保存できます。
+- **囲碁セット** — 基本版の全機能と囲碁棋譜の保存上限解除を一度に購入できます。
+- **囲碁追加** — 基本版を購入済みの方は、追加購入で囲碁棋譜の保存上限を解除できます。
 
-1. インターネット接続と、購入時に使用したストアのアカウントをご確認ください。
-2. KifuClockのホームから「詳細設定」を開きます。
-3. 「Pro機能」を開き、「購入を復元」を押します。
-4. 購入済みの商品が反映されたか確認します。
+各プランは買い切りです。「開発を応援」の商品は、購入するたびに1回だけお支払いいただく任意の支援です。支援では機能は解除されず、購入の復元の対象外です。
 
-購入が保留中の場合は、ストア側の処理が完了しているかご確認ください。復元できない場合は、再購入やアプリの削除をする前にお問い合わせください。
+## 購入や試用が反映されない場合
 
-ストア側の案内もご確認いただけます。
+1. インターネットに接続し、購入時または試用開始時に使ったApple Accountをご確認ください。
+2. ホームの歯車から「詳細設定」を開きます。
+3. 「購入プラン」を開き、「購入を復元」を押します。Appleのサインイン画面が表示された場合は、同じアカウントで認証してください。
+4. 購入したプランや試用の状態が表示されるか確認します。
 
-- [Apple：App内課金が見つからない・使えない場合](https://support.apple.com/ja-jp/108096)
-- [Google Play：アプリ内購入に関する問題](https://support.google.com/googleplay/answer/1050566?hl=ja)
+同じApple Accountで再インストール後に試用を復元した場合も、最初に試用を始めたときの期限が適用されます。購入が保留中の場合は、Apple側で処理が完了しているかご確認ください。復元できない場合は、再購入やアプリの削除をする前にお問い合わせください。
 
-任意の支援購入はProの利用権を付与せず、購入の復元の対象外です。
+[Appleの案内を確認する](https://support.apple.com/ja-jp/108096)
 
-## 棋譜や対局履歴は復元できますか？
+## 棋譜や対局履歴を保管する
 
-「購入を復元」は、購入したProの利用権を確認する操作です。棋譜や対局履歴を復元する機能ではありません。
+「購入を復元」で確認できるのは、購入した機能の利用権と試用期間です。棋譜や対局履歴は端末内に保存されます。KifuClock独自のクラウド同期機能はありません。
 
-棋譜や対局履歴は端末内に保存されます。KifuClock独自のクラウド同期機能はありません。アプリを削除するとデータを失う場合があるため、大切な囲碁棋譜は事前にSGFで書き出して保管してください。
-
-対局時間の記録を保管するには、対局履歴から .kifuclock ファイルを書き出してください。連携した囲碁棋譜も同梱できます。直近5局より古い対局履歴の .kifuclock 書き出しには対局時計Proが必要です。保存済みの囲碁棋譜のSGF書き出しは無料で利用できます。これらの書き出しはアプリ全体のバックアップではありません。
+アプリを削除する前に、大切な囲碁棋譜はSGF形式で書き出してください。対局時間の記録は、対局履歴から .kifuclock ファイルとして書き出せます。連携した囲碁棋譜も同梱できます。これらの書き出しで保管できるのは、選んだ棋譜や対局の記録です。
 
 ## 将棋やチェスにも使えますか？
 
-対局時計は囲碁・将棋・チェスなどに利用できます。棋譜の作成・編集は現在、囲碁に対応しています。
+対局時計は囲碁・将棋・チェスなどに利用できます。棋譜の作成・編集は現在、囲碁のみに対応しています。
 
 将棋・チェスの棋譜機能は今後対応予定です。現在は利用できません。提供時期は未定です。
 
@@ -120,14 +79,39 @@ KifuClockの使い方や購入についてお困りの場合は、以下をご�
 
 For help with KifuClock, email [zukanolab@gmail.com](mailto:zukanolab@gmail.com). For a bug report, include your device, OS and app versions, and the steps that reproduce the issue. The app version appears at the bottom of Advanced Settings. Remove unrelated personal information from any screenshots.
 
-### Restore a Pro purchase
+### 60-day free trial
 
-Connect to the internet and use the store account you bought it with. From the home screen, open Advanced Settings, then Pro features, and choose Restore purchases. Clock Pro and Go Records Pro are separate one-time purchases. Optional support purchases do not unlock Pro and are not restored. If a Pro purchase still does not appear, contact us before buying it again or deleting the app.
+Choose “Check or start the 60-day free trial” on the home screen. The trial starts when you activate it and lasts for 60 days. You can use all clock features, save as many favorite time settings as you like, and view all saved game history and time charts. You can save up to three Go records. Starting the trial requires an internet connection. There is no automatic charge when the trial ends.
+
+After the trial, you can still view saved game history, time charts, and Go records, and export Go records as SGF. To start new games or create, edit, or import Go records, purchase a plan.
+
+### One-time purchases
+
+Open Advanced Settings using the gear icon on the home screen, then choose Purchase options to see prices. You can buy a plan during the trial.
+
+- **Basic** gives you continued access to all clock features. You can create, edit, and store up to three Go records.
+- **Go Bundle** includes all Basic features and unlimited Go record storage in one purchase.
+- **Go Upgrade** removes the Go record storage limit for people who already own Basic.
+
+Each plan is a one-time purchase. Each optional purchase in “Support development” is a single payment. They do not unlock features and cannot be restored.
+
+### If your purchase or trial is missing
+
+1. Connect to the internet and make sure you are using the Apple Account you used to purchase or start your trial.
+2. Open Advanced Settings using the gear icon on the home screen.
+3. Open Purchase options and tap Restore Purchases. If Apple asks you to sign in, use the same account.
+4. Check that your purchased plan or trial status is shown.
+
+If you reinstall KifuClock and restore the trial with the same Apple Account, the original end date still applies. If a purchase is pending, check whether Apple has completed it. If restoring does not help, contact us before buying again or deleting the app.
+
+[See Apple's guidance on restoring in-app purchases](https://support.apple.com/en-us/108096)
 
 ### Keep your game data
 
-Restore purchases restores access to purchased Pro features. It does not restore Go records or game history. Game data is stored on your device, and KifuClock does not provide its own cloud synchronization. Deleting the app may cause you to lose this data, so export important records before deleting it.
+Restore Purchases checks your access to purchased features and your trial. Game history and Go records are stored on your device. KifuClock does not provide its own cloud sync.
 
-You can export saved Go records as SGF files for free. Export time records from game history as .kifuclock files, which can also include a linked Go record. Exporting a .kifuclock file for a game older than the five most recent games requires Clock Pro. These exports are not a full backup of the app.
+Before deleting the app, export important Go records as SGF files. You can also export time records from game history as .kifuclock files and include a linked Go record. Each export saves the selected record or game.
+
+### Turn off usage analytics
 
 You can turn off optional usage analytics in Advanced Settings. This does not stop communication needed to check purchase status, make or restore purchases, or check for new app versions. For details, see the [privacy policy](https://zukanolab.github.io/kifuclock/privacy/en/).
